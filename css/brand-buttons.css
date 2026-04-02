@@ -1,0 +1,139 @@
+/*
+ * LP Student Toolkit – Brand Button Stylesheet
+ * File: css/brand-buttons.css
+ * Màu thương hiệu: #1D9075 (Xanh ngọc)
+ * Tự động nạp qua wp_enqueue_style() trong includes/custom-css.php
+ */
+
+/* ── Bao phủ toàn bộ nút hành động chính của LearnPress ── */
+/* Selector rộng nhất: .lp-button bắt tất cả nút LP dùng class này */
+.lp-button,
+button.lp-button,
+a.lp-button,
+input[type="submit"].lp-button,
+
+/* Nút Start Now / Enroll */
+.learn-press-enroll-button,
+button.learn-press-enroll-button,
+a.learn-press-enroll-button,
+.lp-button.enroll-course,
+
+/* Nút Continue Course */
+.learn-press-continue-button,
+button.learn-press-continue-button,
+a.learn-press-continue-button,
+.lp-button.continue-course,
+
+/* Nút Retake Course */
+.learn-press-retake-course,
+button.learn-press-retake-course,
+.lp-button.retake-course,
+
+/* Nút Start Quiz / Next / Prev trong bài học */
+.lp-button.start,
+.lp-button.button-start-course,
+.course-summary .lp-button {
+    background-color: #1D9075 !important; /* Màu xanh ngọc thương hiệu */
+    border-color:     #155e57 !important; /* Viền đậm hơn */
+    color:            #ffffff !important; /* Chữ trắng */
+    transition: background-color 0.25s ease, transform 0.15s ease !important;
+}
+
+/* Trạng thái hover cho tất cả nút xanh ngọc */
+.lp-button:hover,
+button.lp-button:hover,
+a.lp-button:hover,
+.learn-press-enroll-button:hover,
+.learn-press-continue-button:hover,
+.lp-button.enroll-course:hover,
+.lp-button.continue-course:hover,
+.course-summary .lp-button:hover {
+    background-color: #155e57 !important; /* Xanh ngọc đậm khi hover */
+    transform: translateY(-1px) !important; /* Hiệu ứng nhấc nhẹ */
+}
+
+/* ── Nút FINISH COURSE giữ màu xanh lá riêng để phân biệt ── */
+.learn-press-finish-course-button,
+button.learn-press-finish-course-button,
+a.learn-press-finish-course-button,
+.lp-button.finish-course {
+    background-color: #28a745 !important; /* Xanh lá – hoàn thành */
+    border-color:     #1e7e34 !important;
+    color:            #ffffff !important;
+    transition: background-color 0.25s ease, transform 0.15s ease !important;
+}
+
+/* Hover nút Finish Course */
+.learn-press-finish-course-button:hover,
+.lp-button.finish-course:hover {
+    background-color: #1e7e34 !important;
+    transform: translateY(-1px) !important;
+}
+
+/* ── Block thông tin khóa học (shortcode [lp_course_info]) ── */
+.lpst-course-info-box {
+    border: 2px solid #1D9075;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin: 20px 0;
+    background: #f0f9f7;
+    font-family: inherit;
+}
+
+/* Tiêu đề block khóa học */
+.lpst-course-info-title {
+    color: #1D9075;
+    margin: 0 0 14px;
+    font-size: 1.1em;
+}
+
+/* Danh sách thông tin khóa học */
+.lpst-course-info-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Mỗi dòng thông tin */
+.lpst-course-info-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #c5e8e0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Xóa đường kẻ dưới dòng cuối */
+.lpst-course-info-list li:last-child {
+    border-bottom: none;
+}
+
+/* Badge trạng thái người dùng */
+.lpst-status-badge {
+    background: #1D9075;
+    color: #fff;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 0.88em;
+    font-weight: 600;
+}
+
+/* Thông báo lỗi shortcode */
+.lpst-error {
+    color: #c0392b;
+    border-left: 3px solid #c0392b;
+    padding-left: 10px;
+}
+
+/* ── Responsive: thu gọn trên mobile ── */
+@media (max-width: 600px) {
+    .lpst-course-info-box {
+        padding: 14px 16px;
+    }
+
+    .lpst-course-info-list li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+}
