@@ -1,3 +1,7 @@
+Nguyễn Trần Xuân Bắc
+D18CNPM2
+23810310100
+
 == Mô tả ==
 Plugin bổ sung cho LearnPress:
 1. Thanh thông báo "Học viên mới" đầu trang khóa học.
